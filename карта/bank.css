@@ -1,0 +1,66 @@
+.container {
+    display: flex;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    max-width: 992px;
+    margin: 50px auto;
+    color: #466C6F;
+    font-size: small;
+}
+
+.Card-block {
+    margin: 0 auto;
+    padding: 30px 80px 50px 30px ;
+    border-radius: 15px;
+    text-align: left;
+    font-size: 1em;
+    margin-bottom: .2em;
+    background: url(icon/moon_flag.png) no-repeat bottom right, #9fcdcd;
+    background-size: 330px;
+    background-position: 365px 125px;
+}
+
+.Card-block2 {
+    display: inline-flex;
+    gap: 15px;
+    align-items: end;
+}
+
+.form-control {
+    width: 320px;
+}
+
+.form-control,
+.form-control2 {
+    border: none;
+    padding: 10px;
+    margin: 15px 0;
+    color: #789FA1;
+    background-color: #a9D2D2;
+    border-bottom: 1px solid #466C6F;
+}
+
+.form-control2 {
+    display: block;
+    width: 83px;
+}
+
+.polya, .Card-block2 {
+    width: 350px;
+}
+
+.details{
+    display: flex;
+    position: relative;
+    left: -50px;
+    font: 1em sans-serif;
+    font-weight: bold;
+    word-spacing: 5px;
+    white-space: nowrap;
+    background-color:#DB6423;
+    color: white;
+    padding: 10px 280px 10px 50px;
+    margin-bottom: 20px;
+}
+.polya_img{
+display: inline-flex;
+}

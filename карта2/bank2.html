@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styli.css">
+    <title>Задание 2</title>
+</head>
+<body>
+    <h3>Inputs</h3>
+    <input type="text" placeholder="Enter some text" disabled>
+    <input type="text" value="valid text">
+    <input type="text" value="invalid text" pattern="\d">
+
+    <h3>Check boxes</h3>
+        <label class="sub">
+            <input type="checkbox" > Subscribe
+        </label>
+        <label class="sub">
+            <input type="checkbox" checked> Subscribe
+        </label>
+
+    <h3>Radio buttons</h3>
+    <div class="sub">
+        <label>Gender:</label>
+        <label class="sub"><input type="radio" name="gender" checked>Male</label>
+        <label class="sub"><input type="radio" name="gender">Female</label>
+    </div>
+
+    <h3>Buttons</h3>
+    <button>Active</button>
+    <button class="hover">Hover</button>
+    <button class="danger">Danger</button>
+    <button class="hover_d">Hover</button>
+    <button disabled>Disabled</button>
+    <button class="circle">+</button>
+    <button class="circle danger">-</button>
+    
+    <h3>Text area</h3>
+    <textarea placeholder="Enter some text..."></textarea>
+</body>
+</html>

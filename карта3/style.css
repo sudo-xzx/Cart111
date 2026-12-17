@@ -1,0 +1,103 @@
+.forma{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin: 50px;
+    padding: 30px;
+    max-width: 100vw;
+    border: 1px solid gray;
+    /* box-shadow: 10px 10px 5px grey; // простая тень */
+    /*box-shadow: 5px 5px 10px 3px rgba(0, 0, 0, 0.5); //тень со смещением*/
+    /* box-shadow: inset 0 0 10px #000000;//внутренняя тень */
+    /* box-shadow: 3px 3px 5px red, -3px -3px 5px blue; //двухцветная тень*/
+    box-shadow: 0px 0px 10px 3px rgba(0, 0, 0, 0.5);
+    position: relative;
+}
+
+.image{
+    width: 35px;
+    margin-right: 10px;
+}
+
+.Str{
+    display: flex;
+    width: 100%;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.text-input{
+    width: 100%;
+    height: 35px;
+    border: none;
+    border-bottom: 1px solid gray ;
+    margin-right: 10px;
+}
+
+.reg-per{
+    display: inline-flex;
+    width: 100%;
+    gap: 55px;
+    margin-bottom: 30px;
+}
+
+.reg, .personal{
+  width: 100%;
+}
+
+#pol{
+    height: 38px;
+    width: 100%;
+    background-color: white;
+    border: none;
+    border-bottom: 1px solid gray ;
+    margin-right: 10px;
+}
+
+.sub{
+    display: block;
+}
+.btn{ 
+    position: absolute;  
+    bottom: 30px;
+    right: 30px;
+    color: white;
+    background-color: teal;
+    border: none;
+    padding: 8px 60px;
+    border-radius: 3px;
+    box-shadow: 3px 3px 8px gray; /*  право - низ - радиус размытия*/
+}
+
+.btn:hover{
+    background-color: rgb(12, 95, 95);
+}
+
+.checkBox{
+    margin-bottom: 70px;
+}
+
+/* @media screen and (min-width: 901px) {
+   
+} */
+
+@media screen and (min-width:600px) and (max-width:900px) {
+    .reg-per{
+        display: block;
+    }
+}
+
+@media screen and (max-width:600px) {
+   body{
+    min-width: 525px;
+   }
+    .reg-per{
+        display: block;
+    }
+    #Rf, #Pd, #Pd2{
+        display: block;
+    }
+    #Rf2{
+        padding-left: 45px;
+        width: 89%;
+    }
+   
+}
